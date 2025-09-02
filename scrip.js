@@ -6,4 +6,4 @@ function hasil(arr){
        
 }
 
-hasil([2,3])
+console.log(hasil[2,3])
