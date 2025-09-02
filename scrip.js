@@ -1,7 +1,9 @@
 function hasil(arr){
     let reversed = []
-    for (let i = [0]; i< arr.length-1; i--)
-        return reversed*2
+    for (let i = [reversed.length]; i< reversed.length-1; i--){
+        console.log(i)
+    }
+       
 }
 
-console.log([2,4])
+hasil([2,3])
